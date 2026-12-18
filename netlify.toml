@@ -1,0 +1,25 @@
+# Netlify: a plain static site. No build step; this folder itself is published.
+# Pages, words and engine use Netlify's default caching (always revalidated),
+# so a correction reaches the link at once.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    X-Robots-Tag = "noindex, nofollow"
+
+# Type, textures and pictures change rarely: a phone keeps them for a day.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+# The README is notes for the maker, not part of the book.
+[[redirects]]
+  from = "/README.md"
+  to = "/"
+  status = 301
+  force = true

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Dictionary of Us</title>
+  <meta name="claude:search" content="An interactive digital book styled as an antique leather-bound dictionary. The reader opens the gold-stamped cover and turns ivory paper pages by swiping, clicking a corner or using the arrow keys, reading entries with headwords, pronunciations, numbered senses, examples and cross-references. It resembles an old Oxford or Larousse dictionary, with leather step tabs on the fore-edge and a silk ribbon.">
+  <meta name="theme-color" content="#14100C">
+  <meta name="description" content="A collection of words that meant one thing… until they meant you.">
+
+  <!-- a private gift: not for search engines -->
+  <meta name="robots" content="noindex, nofollow, noarchive">
+
+  <!-- what the link shows when it is sent (Messages, WhatsApp, Instagram…).
+       For WhatsApp and Facebook the image address should be absolute:
+       replace "assets/share/preview.jpg" with the full address once the book has one. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Dictionary of Us">
+  <meta property="og:description" content="A collection of words that meant one thing… until they meant you.">
+  <meta property="og:image" content="https://a00842351-commits.github.io/volume-one/assets/share/preview.jpg">
+  <meta property="og:url" content="https://a00842351-commits.github.io/volume-one/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A leather-bound book, its title stamped in gold: The Dictionary of Us.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- the tab and, if it is kept on a home screen, the book's own icon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/share/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/share/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Dictionary">
+  <meta name="format-detection" content="telephone=no">
+  <!-- the type travels with the book: no outside font service is needed -->
+  <link rel="preload" href="assets/fonts/cormorant-garamond-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-garamond-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/eb-garamond-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="desk" id="desk">
+    <div class="stage" id="stage">
+      <div class="book is-closed" id="book" aria-roledescription="book" aria-label="The Dictionary of Us">
+        <div class="book__board" aria-hidden="true"></div>
+        <div class="book__block" aria-hidden="true">
+          <span class="book__edge book__edge--fore"></span>
+          <span class="book__edge book__edge--foot"></span>
+        </div>
+        <div class="book__pages" id="pages"></div>
+        <nav class="tabs" id="tabs" aria-label="Thumb index"></nav>
+        <div class="ribbon" aria-hidden="true"></div>
+      </div>
+    </div>
+  </main>
+
+  <noscript><p class="noscript">This book needs JavaScript to turn its pages.</p></noscript>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

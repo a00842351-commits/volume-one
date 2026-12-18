@@ -1,0 +1,546 @@
+{
+  "book": {
+    "title": "THE DICTIONARY OF US",
+    "titleLines": [
+      "THE",
+      "DICTIONARY",
+      "OF US"
+    ],
+    "subtitle": "A collection of words that meant one thing… until they meant you.",
+    "volume": "Volume I"
+  },
+  "structure": [
+    {
+      "type": "endpaper"
+    },
+    {
+      "type": "title"
+    },
+    {
+      "type": "dedication"
+    },
+    {
+      "type": "dictionary",
+      "dividers": false,
+      "onePage": true
+    },
+    {
+      "type": "you"
+    },
+    {
+      "type": "zero"
+    },
+    {
+      "type": "blank",
+      "pace": "slow"
+    },
+    {
+      "type": "ending",
+      "pace": "slow"
+    }
+  ],
+  "dedication": {
+    "text": "For the boy who never needed many words to tell me he loves me.",
+    "attribution": "With love, your princess."
+  },
+  "you": {
+    "letter": "Y",
+    "title": "You",
+    "pronunciation": "/juː/",
+    "partOfSpeech": "pronoun",
+    "line": "The reason these words have meaning.",
+    "photo": {
+      "src": "assets/you.jpg",
+      "alt": "Photograph"
+    },
+    "pace": "slow"
+  },
+  "zero": {
+    "letter": "Z",
+    "word": "Zero",
+    "pronunciation": "/ˈzɪr.oʊ/",
+    "partOfSpeech": "noun",
+    "definitions": [
+      {
+        "text": "Nothing; the absence of something."
+      },
+      {
+        "text": "The number of moments I regret choosing you. The number of times I wish our story had gone differently. The number of days I would choose a different life if it meant losing you.",
+        "personal": true
+      }
+    ],
+    "coda": "Zero.",
+    "seeAlso": [
+      "Adventure",
+      "You"
+    ]
+  },
+  "ending": {
+    "text": [
+      "END OF VOLUME I."
+    ],
+    "after": [
+      "There are still countless words left for us to discover together."
+    ],
+    "pause": 2600
+  },
+  "entries": [
+    {
+      "letter": "A",
+      "word": "Adventure",
+      "pronunciation": "/ədˈven.tʃɚ/",
+      "partOfSpeech": "noun",
+      "definitions": [
+        {
+          "text": "An experience where you discover something new, sometimes without knowing where it will take you."
+        },
+        {
+          "text": "Así como empezamos. Our little story, a roller coaster of emotions, moments where we didn’t know exactly where we were going, but somehow we ended up here. And I’m so glad I ended up here.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Journey",
+        "Right"
+      ]
+    },
+    {
+      "letter": "B",
+      "word": "Besito",
+      "pronunciation": "/beˈsi.to/",
+      "partOfSpeech": "noun",
+      "definitions": [
+        {
+          "text": "A small kiss."
+        },
+        {
+          "text": "Esos que me das cuando te los pido, pero más importante, esos que me das cuando sabes que los necesito. The little moments that make me feel loved, and something I will never stop asking you for.",
+          "personal": true
+        }
+      ],
+      "example": "“Dame besito.”",
+      "seeAlso": [
+        "XO",
+        "Love"
+      ]
+    },
+    {
+      "letter": "C",
+      "word": "Caring",
+      "pronunciation": "/ˈker.ɪŋ/",
+      "partOfSpeech": "adjective",
+      "definitions": [
+        {
+          "text": "Showing kindness, attention, and concern for someone you love."
+        },
+        {
+          "text": "The reason I feel so lucky to have you. You make me feel considered in ways big and small. You think about me, you listen to me, you care about how I feel, and you always make me feel loved.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Home",
+        "Everything"
+      ]
+    },
+    {
+      "letter": "D",
+      "word": "Debrief",
+      "pronunciation": "/diːˈbriːf/",
+      "partOfSpeech": "verb",
+      "definitions": [
+        {
+          "text": "To talk through and explain something in detail after it happens."
+        },
+        {
+          "text": "One of my favorite parts of us. Telling you everything: the important things, the random things, and the things that make absolutely no sense to anyone else but us.",
+          "personal": true
+        }
+      ],
+      "example": "“Let’s debrief.”",
+      "seeAlso": [
+        "Time",
+        "Quiet"
+      ]
+    },
+    {
+      "letter": "E",
+      "word": "Everything",
+      "pronunciation": "/ˈev.ri.θɪŋ/",
+      "partOfSpeech": "pronoun",
+      "definitions": [
+        {
+          "text": "All things considered together as one."
+        },
+        {
+          "text": "What you are to me. My comfort, my happiness, my love, my everything. The person who makes every moment of my life feel a little more special just because you’re in it.",
+          "personal": true
+        }
+      ],
+      "example": "“You.”",
+      "seeAlso": [
+        "You"
+      ]
+    },
+    {
+      "letter": "F",
+      "word": "Freaky",
+      "pronunciation": "/ˈfriː.ki/",
+      "partOfSpeech": "adjective",
+      "definitions": [
+        {
+          "text": "You know what I mean ;)"
+        }
+      ],
+      "seeAlso": [
+        "XO"
+      ]
+    },
+    {
+      "letter": "G",
+      "word": "Grateful",
+      "pronunciation": "/ˈɡreɪt.fəl/",
+      "partOfSpeech": "adjective",
+      "definitions": [
+        {
+          "text": "Feeling thankful and appreciative."
+        },
+        {
+          "text": "The feeling I have when I think about you. I am so grateful that I get to love you, that I get to know you, and that I get to experience the kind of love I always hoped I would find.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Lucky",
+        "Everything"
+      ]
+    },
+    {
+      "letter": "H",
+      "word": "Home",
+      "pronunciation": "/hoʊm/",
+      "partOfSpeech": "noun",
+      "definitions": [
+        {
+          "text": "A place where someone feels safe, comfortable, and like they belong."
+        },
+        {
+          "text": "What you feel like to me. Somewhere I always want to be, where I can be myself, feel understood, and feel loved. I never knew home could be a person until I met you. And someday, I hope we get to build one together.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Quiet",
+        "You"
+      ],
+      "pace": "slow"
+    },
+    {
+      "letter": "I",
+      "word": "Infinito",
+      "pronunciation": "/in.fiˈni.to/",
+      "partOfSpeech": "noun",
+      "definitions": [
+        {
+          "text": "Something without limits or an end."
+        },
+        {
+          "text": "Every time I ask you “¿cuánto me amas?” and you say “hasta el infinito.” Aunque te diga que es mentira, it’s the answer I always want to hear. A love that feels endless, bigger than words, and somehow still grows every day.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Love",
+        "Time"
+      ]
+    },
+    {
+      "letter": "J",
+      "word": "Journey",
+      "pronunciation": "/ˈdʒɝː.ni/",
+      "partOfSpeech": "noun",
+      "definitions": [
+        {
+          "text": "The act of traveling from one place to another."
+        },
+        {
+          "text": "Everything that brought us here. The moments we had to figure things out, the feelings we had to understand, and every step that led me to you.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Adventure",
+        "Right"
+      ]
+    },
+    {
+      "letter": "K",
+      "word": "Keep",
+      "pronunciation": "/kiː/",
+      "partOfSpeech": "verb",
+      "definitions": [
+        {
+          "text": "To continue having, holding, or maintaining something."
+        },
+        {
+          "text": "Keep choosing me. Keep laughing with me. Keep letting me love you. Keep being the person who makes my world feel a little better just by being in it.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Time",
+        "You"
+      ]
+    },
+    {
+      "letter": "L",
+      "word": "Love",
+      "pronunciation": "/lʌv/",
+      "partOfSpeech": "noun",
+      "definitions": [
+        {
+          "text": "A deep feeling of affection, care, and connection toward someone."
+        },
+        {
+          "text": "Something I thought I understood until I met you. The way I look at you, the way I care about you, and the way my heart feels so full knowing I get to love you.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Everything",
+        "Soulmate"
+      ]
+    },
+    {
+      "letter": "M",
+      "word": "Mi",
+      "pronunciation": "/miː/",
+      "partOfSpeech": "possessive adjective",
+      "definitions": [
+        {
+          "text": "A word used to show belonging."
+        },
+        {
+          "text": "My favorite word when it comes to you. Mi niño, mi amor, mi vida, mi bebé, mi todo. Somehow every version of “mi” feels like another way of saying how much you mean to me.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Everything",
+        "You"
+      ]
+    },
+    {
+      "letter": "N",
+      "word": "Nights",
+      "pronunciation": "/naɪts/",
+      "partOfSpeech": "noun",
+      "definitions": [
+        {
+          "text": "The period of time between sunset and sunrise."
+        },
+        {
+          "text": "The moments I never want to end. The conversations, the laughs, the comfort, and the feeling of being exactly where I want to be because I’m with you.",
+          "personal": true
+        }
+      ],
+      "example": "“The rainy nights I get to spend next to you, aunque se esté cayendo el cielo y nos toque llegar empapados.”",
+      "seeAlso": [
+        "Home",
+        "Time"
+      ]
+    },
+    {
+      "letter": "O",
+      "word": "OMG",
+      "pronunciation": "/ˌoʊ.emˈdʒiː/",
+      "partOfSpeech": "interjection",
+      "definitions": [
+        {
+          "text": "An expression used when something is surprising, funny, or unbelievable."
+        },
+        {
+          "text": "The word you stole from me and somehow made part of your own vocabulary. The one that comes out when you make me laugh, when you’re being dumb, or when we’re just being us.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Unique",
+        "You"
+      ]
+    },
+    {
+      "letter": "P",
+      "word": "Pinky",
+      "pronunciation": "/ˈpɪŋ.ki/",
+      "partOfSpeech": "noun",
+      "definitions": [
+        {
+          "text": "The smallest finger of the hand."
+        },
+        {
+          "text": "Our little promise that means honesty, even when the truth is difficult. The reminder that we can trust each other, tell each other everything, and always choose to be honest (even if we have to force it out of each other).",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Trust",
+        "Love"
+      ]
+    },
+    {
+      "letter": "Q",
+      "word": "Quiet",
+      "pronunciation": "/ˈkwaɪ.ət/",
+      "partOfSpeech": "adjective",
+      "definitions": [
+        {
+          "text": "Making little or no noise."
+        },
+        {
+          "text": "The feeling I get when I’m with you and my brain finally gets to rest. The moments where I don’t have to overthink, explain, or be anything other than myself. Whether we’re pretending to take a 30 minute nap that turns into three hours, or cuando nos pedimos cariño y simplemente nos abrazamos, those are the moments where I can just be.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Home",
+        "Nights"
+      ],
+      "pace": "slow"
+    },
+    {
+      "letter": "R",
+      "word": "Right",
+      "pronunciation": "/raɪt/",
+      "partOfSpeech": "adjective",
+      "definitions": [
+        {
+          "text": "Correct, true, or suitable."
+        },
+        {
+          "text": "The feeling of knowing I’m exactly where I’m supposed to be. With the right person, at the right time, in the right place.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Journey",
+        "Home"
+      ]
+    },
+    {
+      "letter": "S",
+      "word": "Soulmate",
+      "pronunciation": "/ˈsoʊl.meɪt/",
+      "partOfSpeech": "noun",
+      "definitions": [
+        {
+          "text": "A person with whom you feel a deep connection."
+        },
+        {
+          "text": "You. The person who feels like home, my best friend, and someone I want to keep discovering every day. I don’t know what the future holds, but I know I’m grateful that I get to experience this kind of love with you.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "You",
+        "Love"
+      ],
+      "pace": "slow"
+    },
+    {
+      "letter": "T",
+      "word": "Time",
+      "pronunciation": "/taɪm/",
+      "partOfSpeech": "noun",
+      "definitions": [
+        {
+          "text": "The continued progress of existence measured in moments, days, and years."
+        },
+        {
+          "text": "Something I hope we never run out of. But more than anything, something I want to appreciate while I have it, just like you always remind me to do. I want to enjoy the present, every moment we get together, because even the smallest pieces of time with you become memories I want to keep.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Nights",
+        "Keep"
+      ],
+      "pace": "slow"
+    },
+    {
+      "letter": "U",
+      "word": "Unique",
+      "pronunciation": "/juːˈniːk/",
+      "partOfSpeech": "adjective",
+      "definitions": [
+        {
+          "text": "Being the only one of its kind; unlike anything else."
+        },
+        {
+          "text": "Exactly what you are to me. The way you love me, the way you make me feel, and the relationship we’ve built together are something I have never experienced before. There is no one like you, and there is nothing like us.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Irreplaceable",
+        "Soulmate"
+      ]
+    },
+    {
+      "letter": "V",
+      "word": "Version",
+      "pronunciation": "/ˈvɝː.ʒən/",
+      "partOfSpeech": "noun",
+      "definitions": [
+        {
+          "text": "A particular form or way something exists."
+        },
+        {
+          "text": "Every version of you is one I’m lucky to know. The person you are when you laugh, when you care, when you’re being yourself, and even the parts of you that not everyone gets to see. I love getting to discover you more every day.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Unique",
+        "You"
+      ]
+    },
+    {
+      "letter": "W",
+      "word": "W",
+      "pronunciation": "/ˈdʌbəl.juː/",
+      "partOfSpeech": "noun (internet slang)",
+      "definitions": [
+        {
+          "text": "A win."
+        },
+        {
+          "text": "Every moment with you.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Everything"
+      ]
+    },
+    {
+      "letter": "X",
+      "word": "XO",
+      "pronunciation": "/ˌɛksˈoʊ/",
+      "partOfSpeech": "noun",
+      "definitions": [
+        {
+          "text": "A symbol representing hugs and kisses."
+        },
+        {
+          "text": "A little reminder of affection, no matter where we are. I hope we never run out of these.",
+          "personal": true
+        }
+      ],
+      "seeAlso": [
+        "Besito",
+        "Love"
+      ]
+    }
+  ]
+}

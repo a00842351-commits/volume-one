@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <filter id="grain" x="0" y="0">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 0.36  0 0 0 0 0.27  0 0 0 0 0.17  0 0 0 0.55 -0.12"/>
+  </filter>
+  <filter id="fibre" x="0" y="0">
+    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.18" numOctaves="2" seed="7" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 0.45  0 0 0 0 0.35  0 0 0 0 0.22  0 0 0 0.35 -0.1"/>
+  </filter>
+  <rect width="240" height="240" filter="url(#grain)"/>
+  <rect width="240" height="240" filter="url(#fibre)"/>
+</svg>
